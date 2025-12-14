@@ -1,4 +1,4 @@
-# Task Manager - AI-Powered Task Management Application
+# [Task Manager - AI-Powered Task Management Application](https://edt-ech.vercel.app/)
 
 A modern, full-stack task management application built with Next.js 16, featuring AI-powered task suggestions, secure authentication, and a beautiful, responsive UI.
 
